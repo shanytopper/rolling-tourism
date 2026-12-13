@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ROLLING TOURISM LTD</title>
+  <meta name="description" content="ROLLING TOURISM LTD develops mobile games where visitors solve riddles as they explore parks and museums.">
+  <meta name="theme-color" content="#f5faf9">
+  <!-- The Google Search Console ownership tag belongs here. -->
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: #123d3d;
+      background: linear-gradient(#f5faf9 10%, #fdfdf9 59%, #fdf6e6);
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+    }
+    main {
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      min-height: 100vh;
+      min-height: 100svh;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      grid-template-rows: 1fr auto;
+    }
+    .intro {
+      align-self: center;
+      text-align: center;
+      padding: max(3rem, 9vh) 1.3rem 1rem;
+    }
+    h1 {
+      margin: 0;
+      font: 700 clamp(2rem, 5vw, 5rem)/1.07 "Segoe UI", -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+      letter-spacing: -.048em;
+      text-wrap: balance;
+    }
+    .name { white-space: normal; }
+    p {
+      margin: 1.25rem auto 1.65rem;
+      max-width: 45ch;
+      font-size: clamp(1.0625rem, 1.48vw, 1.3125rem);
+      line-height: 1.55;
+      color: #395959;
+      text-wrap: balance;
+    }
+    a {
+      display: inline-flex;
+      max-width: 100%;
+      overflow-wrap: anywhere;
+      align-items: center;
+      gap: .62em;
+      min-height: 2.75rem;
+      font-size: clamp(1rem, 1.22vw, 1.125rem);
+      color: #07655d;
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-decoration-color: #68a9a2;
+      text-underline-offset: .28em;
+      font-weight: 600;
+    }
+    a:hover { color: #093d3b; text-decoration-color: currentColor; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
+    .mail { width: 1.16em; height: 1.16em; flex: none; }
+    .hills {
+      width: max(100%, 115vh);
+      width: max(100%, 115svh);
+      height: clamp(10rem, 42vh, 40vw);
+      height: clamp(10rem, 42svh, 40vw);
+      position: relative;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: -1;
+      pointer-events: none;
+    }
+    .sun {
+      position: absolute;
+      top: 11%;
+      left: 60%;
+      width: min(8%, 11vh);
+      border-radius: 100%;
+      aspect-ratio: 1;
+      background: #f6b366;
+    }
+    .hills > svg { position: absolute; width: 100%; height: 100%; inset: 0; }
+    @media (max-aspect-ratio: 1/1) {
+      .hills { width: min(117svh, 300vw); height: min(43svh, 104vw); }
+      .intro { padding-top: 10svh; }
+      h1 { font-size: clamp(1.9rem, 8.5vw, 3.3rem); }
+      p { max-width: 34ch; }
+    }
+    @media (min-width: 21rem) {
+      .name { white-space: nowrap; }
+    }
+    @media (max-height: 34rem) {
+      .intro { padding-top: 2rem; }
+      p { margin: .85rem auto; }
+      .hills { height: 32vh; min-height: 6.5rem; }
+    }
+    @media (forced-colors: active) { .hills { visibility: hidden; } }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="intro">
+      <h1>ROLLING <span class="name">TOURISM LTD</span></h1>
+      <p>We develop mobile games where visitors solve riddles as they explore parks and museums.</p>
+      <a href="mailto:shanytopper@gmail.com">
+        <svg class="mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" aria-hidden="true">
+          <rect x="2" y="4.5" width="20" height="15" rx="2.4"/>
+          <path d="m3 6 9 7 9-7"/>
+        </svg>
+        shanytopper@gmail.com
+      </a>
+    </div>
+    <div class="hills" aria-hidden="true">
+      <div class="sun"></div>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 500" preserveAspectRatio="none">
+        <defs>
+          <path id="cypress" d="M-1 2v-9C-14-6-6-50 0-67 7-51 13-6 1-7V2Z"/>
+          <path id="bird" d="M0 0Q9 0 14 7Q17 0 26-3" fill="none" stroke="#376565" stroke-width="2" stroke-linecap="round"/>
+        </defs>
+        <use href="#bird" transform="translate(651 89) rotate(6) scale(.88)"/>
+        <use href="#bird" transform="translate(690 73) rotate(-9) scale(.67)"/>
+        <use href="#bird" transform="translate(696 109) rotate(3) scale(.52)"/>
+        <path fill="#d1e7e0" d="M0 99Q176 75 309 153T590 187C663 166 680 136 772 141S878 172 953 156Q1061 130 1169 160T1396 119Q1495 68 1600 84V500H0Z"/>
+        <path fill="#a5cfc5" d="M0 174Q204 113 400 192T764 219C921 177 976 213 1097 159S1260 112 1378 153Q1511 179 1600 140V500H0Z"/>
+        <path fill="#7db4a8" d="M0 143C204 130 258 257 470 198S694 177 846 225Q1003 273 1210 223T1600 205V500H0Z"/>
+        <path fill="#57998c" d="M0 230Q165 180 340 215T705 276C851 290 988 205 1128 198S1410 274 1600 151V500H0Z"/>
+        <path fill="#347e73" d="M0 156C170 292 267 239 438 235S712 287 825 313Q1144 390 1600 203V500H0Z"/>
+        <g fill="#20675f">
+          <use href="#cypress" transform="translate(1085 294) scale(.67)"/>
+          <use href="#cypress" transform="translate(1103 288) scale(.96)"/>
+          <use href="#cypress" transform="translate(1118 284) scale(.53)"/>
+          <path d="M0 290Q214 222 432 326Q648 406 1052 301T1600 247V500H0Z"/>
+        </g>
+        <path fill="#155550" d="M0 231C215 209 321 293 531 309S788 340 877 371C1098 443 1353 274 1600 302V500H0Z"/>
+        <g fill="#103f40">
+          <use href="#cypress" transform="translate(522 376) scale(1.15)"/>
+          <use href="#cypress" transform="translate(544 379) scale(1.48)"/>
+          <use href="#cypress" transform="translate(568 381) scale(.83)"/>
+          <path d="M0 294C199 365 372 341 560 375S907 422 1073 401 1399 310 1600 346V500H0Z"/>
+        </g>
+        <path fill="#f4dfb5" d="M844 305C682 335 968 337 922 372S716 406 630 500H758C769 438 940 409 948 374S723 334 852 305Z"/>
+      </svg>
+    </div>
+  </main>
+</body>
+</html>
